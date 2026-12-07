@@ -1,0 +1,6 @@
+{
+  "name": "المكتبة الصورية — أرشيف التصوير الرقمي",
+  "description": "منصة أرشيف ومكتبة تصوير رقمي مؤسسية باللغة العربية لعرض وتوثيق الصور الفوتوغرافية والألبومات بدقة عالية وبيانات EXIF الكاملة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
