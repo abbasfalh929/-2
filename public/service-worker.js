@@ -1,5 +1,5 @@
-const CACHE_VERSION = 'photo-archive-v1';
-const RUNTIME_CACHE = 'photo-archive-runtime-v1';
+const CACHE_VERSION = 'photo-archive-v2';
+const RUNTIME_CACHE = 'photo-archive-runtime-v2';
 
 const APP_SHELL_ASSETS = [
   '/',
