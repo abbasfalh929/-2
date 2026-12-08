@@ -1,0 +1,24 @@
+[build]
+  # Run the Vite production build so index.html is rewritten to reference the
+  # hashed, compiled bundles instead of the raw /src/main.tsx source entry.
+  command = "npm run build"
+  # Vite's default output directory.
+  publish = "dist"
+
+# Single-page app fallback: serve index.html for client-side routes.
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+
+# Never cache the service worker itself so updates are picked up immediately.
+[[headers]]
+  for = "/service-worker.js"
+  [headers.values]
+    Cache-Control = "no-cache"
+
+# Hashed build assets are safe to cache forever.
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
